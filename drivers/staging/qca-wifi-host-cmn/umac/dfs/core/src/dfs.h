@@ -510,7 +510,7 @@ struct dfs_event {
 	int16_t   re_psidx_diff;
 
 	STAILQ_ENTRY(dfs_event) re_list;
-} qdf_packed;
+};
 
 #define DFS_AR_MAX_ACK_RADAR_DUR   511
 #define DFS_AR_MAX_NUM_PEAKS       3
@@ -752,7 +752,7 @@ struct dfs_nolelem {
 	uint32_t       nol_timeout_ms;
 	qdf_timer_t    nol_timer;
 	struct dfs_nolelem *nol_next;
-} qdf_packed;
+};
 
 
 /**
