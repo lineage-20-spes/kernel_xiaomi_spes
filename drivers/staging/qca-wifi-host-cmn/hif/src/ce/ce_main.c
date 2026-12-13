@@ -4295,7 +4295,7 @@ void hif_log_ce_info(struct hif_softc *scn, uint8_t *data,
 	if (*offset + size > QDF_WLAN_HANG_FW_OFFSET)
 		return;
 
-	QDF_HANG_EVT_SET_HDR(&info.tlv_header, HANG_EVT_TAG_CE_INFO,
+	QDF_HANG_EVT_SET_HDR(info.tlv_header, HANG_EVT_TAG_CE_INFO,
 			     size - QDF_HANG_EVENT_TLV_HDR_SIZE);
 
 	qdf_mem_copy(data + *offset, &info, size);

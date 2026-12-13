@@ -184,7 +184,7 @@ void htc_log_hang_credit_history(struct notifier_block *block, void *data)
 		if (htc_hang_data->offset + total_len > QDF_WLAN_HANG_FW_OFFSET)
 			return;
 
-		QDF_HANG_EVT_SET_HDR(&cmd->tlv_header,
+		QDF_HANG_EVT_SET_HDR(cmd->tlv_header,
 				     HANG_EVT_TAG_HTC_CREDIT_HIST,
 		QDF_HANG_GET_STRUCT_TLVLEN(struct htc_hang_data_fixed_param));
 		qdf_mem_copy(&cmd->credit_hist, hist, sizeof(*hist));

@@ -65,7 +65,7 @@ static int wlan_hdd_recovery_notifier_call(struct notifier_block *block,
 		if (hdd_hang_data->offset + total_len > QDF_WLAN_HANG_FW_OFFSET)
 			return NOTIFY_STOP_MASK;
 		cmd_scan = (struct hdd_scan_fixed_param *)hdd_buf_ptr;
-		QDF_HANG_EVT_SET_HDR(&cmd_scan->tlv_header,
+		QDF_HANG_EVT_SET_HDR(cmd_scan->tlv_header,
 				     HANG_EVT_TAG_OS_IF_SCAN,
 		QDF_HANG_GET_STRUCT_TLVLEN(struct hdd_scan_fixed_param));
 		cmd_scan->last_scan_reject_vdev_id =
@@ -96,7 +96,7 @@ static int wlan_hdd_recovery_notifier_call(struct notifier_block *block,
 			return NOTIFY_STOP_MASK;
 		}
 		cmd = (struct hdd_hang_event_fixed_param *)hdd_buf_ptr;
-		QDF_HANG_EVT_SET_HDR(&cmd->tlv_header,
+		QDF_HANG_EVT_SET_HDR(cmd->tlv_header,
 				     HANG_EVT_TAG_OS_IF,
 		QDF_HANG_GET_STRUCT_TLVLEN(struct hdd_hang_event_fixed_param));
 		cmd->vdev_id = wlan_vdev_get_id(vdev);

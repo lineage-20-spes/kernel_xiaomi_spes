@@ -143,7 +143,7 @@ int ol_peer_recovery_notifier_cb(struct notifier_block *block,
 			QDF_WLAN_HANG_FW_OFFSET)
 		return NOTIFY_STOP_MASK;
 
-	QDF_HANG_EVT_SET_HDR(&hang_data.tlv_header,
+	QDF_HANG_EVT_SET_HDR(hang_data.tlv_header,
 			     HANG_EVT_TAG_DP_PEER_INFO,
 			     QDF_HANG_GET_STRUCT_TLVLEN(struct peer_hang_data));
 

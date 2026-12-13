@@ -2498,7 +2498,7 @@ bool hif_log_pcie_info(struct hif_softc *scn, uint8_t *data,
 	pfrm_read_config_word(sc->pdev, PCI_DEVICE_ID, &info.dev_id);
 
 	size = sizeof(info);
-	QDF_HANG_EVT_SET_HDR(&info.tlv_header, HANG_EVT_TAG_BUS_INFO,
+	QDF_HANG_EVT_SET_HDR(info.tlv_header, HANG_EVT_TAG_BUS_INFO,
 			     size - QDF_HANG_EVENT_TLV_HDR_SIZE);
 
 	if (*offset + size > QDF_WLAN_HANG_FW_OFFSET)

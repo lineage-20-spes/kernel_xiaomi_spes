@@ -79,7 +79,7 @@ static void wmi_log_history(struct notifier_block *block, void *data,
 			wmi_buf_ptr = (wmi_hang_data->hang_data +
 				       wmi_hang_data->offset);
 			cmd = ((struct wmi_hang_data_fixed_param *)wmi_buf_ptr);
-			QDF_HANG_EVT_SET_HDR(&cmd->tlv_header,
+			QDF_HANG_EVT_SET_HDR(cmd->tlv_header,
 					     HANG_EVT_TAG_WMI_EVT_HIST,
 		  QDF_HANG_GET_STRUCT_TLVLEN(struct wmi_hang_data_fixed_param));
 		     wmi_evt = &(((struct wmi_event_debug *)wmi_log->buf)[pos]);
@@ -92,7 +92,7 @@ static void wmi_log_history(struct notifier_block *block, void *data,
 			wmi_buf_ptr = (wmi_hang_data->hang_data +
 				       wmi_hang_data->offset);
 			cmd = ((struct wmi_hang_data_fixed_param *)wmi_buf_ptr);
-			QDF_HANG_EVT_SET_HDR(&cmd->tlv_header,
+			QDF_HANG_EVT_SET_HDR(cmd->tlv_header,
 					     HANG_EVT_TAG_WMI_CMD_HIST,
 		 QDF_HANG_GET_STRUCT_TLVLEN(struct wmi_hang_data_fixed_param));
 		   wmi_cmd = &(((struct wmi_command_debug *)wmi_log->buf)[pos]);

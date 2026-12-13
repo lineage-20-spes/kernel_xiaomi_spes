@@ -60,8 +60,8 @@ enum hang_event_tag {
 
 #define QDF_HANG_EVENT_TLV_HDR_SIZE   (sizeof(uint16_t))
 
-#define QDF_HANG_EVT_SET_HDR(tlv_buf, tag, len) \
-	(((uint16_t *)(tlv_buf))[0]) = (((tag) << 8) | ((len) & 0x000000FF))
+#define QDF_HANG_EVT_SET_HDR(tlv_hdr, tag, len) \
+	((tlv_hdr) = (((tag) << 8) | ((len) & 0x000000FF)))
 
 #define QDF_HANG_GET_STRUCT_TLVLEN(tlv_struct) \
 	((uint16_t)(sizeof(tlv_struct) - QDF_HANG_EVENT_TLV_HDR_SIZE))
